@@ -1,0 +1,42 @@
+[
+  {
+    "id": 1,
+    "title": "Aura Farming lab",
+    "subject": "Aura Farmeducation",
+    "type": 1,
+    "dueAt": "2026-12-16",
+    "status": "done"
+  },
+  {
+    "id": 2,
+    "title": "Playing Chickengun",
+    "subject": "Basics of Chickengun",
+    "type": 0,
+    "dueAt": "2026-07-12",
+    "status": 1
+  },
+  {
+    "id": 3,
+    "title": "Vibecoding",
+    "subject": "Vibecoding lifestyle",
+    "type": 1,
+    "dueAt": "2026-10-27",
+    "status": 2
+  },
+  {
+    "id": 4,
+    "title": "New task for test",
+    "subject": "Test tasks company",
+    "type": 1,
+    "dueAt": "2026-12-19",
+    "status": "done"
+  },
+  {
+    "id": 5,
+    "title": "Client test task",
+    "subject": "Client tasks company",
+    "type": 1,
+    "dueAt": "2026-12-26",
+    "status": "open"
+  }
+]
